@@ -22,7 +22,9 @@ Doctors ask "Does this run in your family?" and most people can't answer, becaus
 
 ### Understanding the risk
 
+- **When it started.** A chart of the age each relative's condition began, one row per condition, colored by side of the family, with your own age marked, so a pattern like "heart disease in the early 50s" stands out.
 - **Family-history risk levels.** Each condition gets a **High**, **Moderate**, or **Average** level, in red, yellow, and green, with a plain-language reason ("Grandpa S. had it at 52, which counts as early"). Clicking a condition highlights the relatives who have it.
+- **How it's passed down.** Click a condition and colored lines trace each relative who has it down to you, with a note saying which side of the family it comes from.
 - **What each disease is,** with a link to the official CDC or NIH page.
 - **Who to see.** Each risk names the kind of specialist who treats it, such as a cardiologist for heart disease, and suggests a genetic counselor when a cancer runs strongly in the family.
 - **Find a doctor nearby.** Type a ZIP code to see up to five nearby specialists of that kind, with address, map link, and phone number, from the U.S. government's public directory of licensed clinicians. A short guide shows first-time users how, and a clear message explains a mistyped ZIP code or an area with no matches.
