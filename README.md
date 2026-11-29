@@ -34,6 +34,7 @@ Doctors ask "Does this run in your family?" and most people can't answer, becaus
 - **My health.** Your medications (dose and how often) and allergies (and the reaction). It stays private to you, even when the family tree is shared.
 - **Doctor visits.** Log each visit with the doctor, the reason, questions to ask (suggested from your family's risks), notes, and next steps.
 - **Reminders.** "Add to calendar" saves a visit to Apple, Google, or Outlook calendar, and a **Coming up** card lists visits in the next 60 days.
+- **QR code for your doctor.** The doctor scans it and sees your family history on their own phone, read-only. The history is packed into the link itself, listing relatives by relationship rather than name, so nothing is uploaded.
 - **Doctor summary.** One printable page with risk levels, who to see, relatives with conditions, your medications and allergies, and **questions for your doctor** with space for the answers. It prints or saves as a PDF.
 
 ### Your family's story
@@ -141,7 +142,7 @@ The app is a static single-page app that works entirely in the browser; without 
 
 ## Tech stack
 
-React 19 · TypeScript · Vite · SVG · d3-geo (heritage map) · Firebase Auth and Firestore (family sharing) · Vitest · Lucide icons · Vercel (doctor search) · GitHub Pages
+React 19 · TypeScript · Vite · SVG · d3-geo (heritage map) · qrcode · Firebase Auth and Firestore (family sharing) · Vitest · Lucide icons · Vercel (doctor search) · GitHub Pages
 
 ## Run it locally
 
