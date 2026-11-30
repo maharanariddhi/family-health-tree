@@ -173,7 +173,7 @@ Family sharing needs a Firebase project. Put its web settings in a `.env.local` 
 npm test
 ```
 
-328 tests in 54 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its messages, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree and timeline pictures' layout, the timeline, the About & privacy and Settings pages, pattern finding, the printed family packet, condition pages and their explanations, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
+328 tests in 53 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its messages, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree and timeline pictures' layout, the timeline, the About & privacy and Settings pages, pattern finding, the printed family packet, condition pages and their explanations, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
 
 ## Speed and accessibility
 
