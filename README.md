@@ -174,6 +174,17 @@ npm test
 
 321 tests in 52 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its messages, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree and timeline pictures' layout, the timeline, the About & privacy and Settings pages, pattern finding, the printed family packet, condition pages and their explanations, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
 
+## Speed and accessibility
+
+Google Lighthouse scores for the welcome screen (Lighthouse 12, November 30, 2026):
+
+| | Performance | Accessibility | Best practices | SEO |
+|---|---|---|---|---|
+| Phone | 98 | 100 | 100 | 100 |
+| Laptop | 100 | 100 | 100 | 100 |
+
+To get there, every text and button color was checked to reach at least a 4.5:1 contrast ratio in light and dark mode and in all seven theme colors, and each page besides the tree loads only when it's first opened, so the first screen appears in under 2 seconds on a phone.
+
 ## Deploy
 
 The site:
