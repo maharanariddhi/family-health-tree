@@ -21,6 +21,7 @@ Doctors ask "Does this run in your family?" and most people can't answer, becaus
 - **Ask a relative.** Send a question about someone ("How old was Grandpa when his heart disease started?") as a link. The relative answers on their phone with no account, sends a link back, and the answer drops into that person's notes. The question and answer travel inside the links; nothing is stored on a server.
 - **Family timeline.** A Timeline tab tells the family's story year by year: births, when each condition started, deaths, your doctor visits, and family moments you add ("1998: Mom moved to Chicago"). Years are worked out from ages (marked "about") or from an optional Year born.
 - **About & privacy.** A plain-language page, linked from every screen, listing each kind of information the app keeps, where it's kept, who can see it, and how to erase it.
+- **Patterns in your family.** For any condition two or more people share, the tree page points out what stands out ("2 on Mom's side", "In 3 generations", "Started younger in each generation: 55 → 45 → 30") and can light those people up in the chart. Observations only, never a diagnosis.
 - **Notes** on each person and each condition, marked with a note icon in the chart.
 - **Any condition.** Pick from common conditions or type your own.
 
@@ -169,7 +170,7 @@ Family sharing needs a Firebase project. Put its web settings in a `.env.local` 
 npm test
 ```
 
-258 tests in 43 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its messages, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree picture's layout, the timeline, the About & privacy and Settings pages, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
+271 tests in 45 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its messages, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree picture's layout, the timeline, the About & privacy and Settings pages, pattern finding, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
 
 ## Deploy
 
