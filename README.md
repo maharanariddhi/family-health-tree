@@ -23,6 +23,7 @@ Doctors ask "Does this run in your family?" and most people can't answer, becaus
 - **About & privacy.** A plain-language page, linked from every screen, listing each kind of information the app keeps, where it's kept, who can see it, and how to erase it.
 - **Patterns in your family.** For any condition two or more people share, the tree page points out what stands out ("2 on Mom's side", "In 3 generations", "Started younger in each generation: 55 → 45 → 30") and can light those people up in the chart. Observations only, never a diagnosis.
 - **Conditions.** A menu page listing every condition in the family. Each opens its own Questions & answers page: what it is, with a three-step drawing of how it develops, the signs, who in the family has it and when it started, why family history matters (BRCA genes, Lynch syndrome, and more), what else raises the chance, how doctors check for it, who to see, and what to ask. Written from public CDC and NIH information, in English and Spanish.
+- **Relatives' medicines.** Record what a relative took for a condition, with a note like "helped a lot". It shows on the Doctor summary and on that condition's page, as a family record rather than a recommendation.
 - **Notes** on each person and each condition, marked with a note icon in the chart.
 - **Any condition.** Pick from common conditions or type your own.
 
@@ -172,15 +173,15 @@ Family sharing needs a Firebase project. Put its web settings in a `.env.local` 
 npm test
 ```
 
-321 tests in 52 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its messages, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree and timeline pictures' layout, the timeline, the About & privacy and Settings pages, pattern finding, the printed family packet, condition pages and their explanations, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
+328 tests in 54 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its messages, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree and timeline pictures' layout, the timeline, the About & privacy and Settings pages, pattern finding, the printed family packet, condition pages and their explanations, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
 
 ## Speed and accessibility
 
-Google Lighthouse scores for the welcome screen (Lighthouse 12, November 30, 2026):
+Google Lighthouse scores for the welcome screen (Lighthouse 12, on the live site, November 30, 2026):
 
 | | Performance | Accessibility | Best practices | SEO |
 |---|---|---|---|---|
-| Phone | 98 | 100 | 100 | 100 |
+| Phone | 99 | 100 | 100 | 100 |
 | Laptop | 100 | 100 | 100 | 100 |
 
 To get there, every text and button color was checked to reach at least a 4.5:1 contrast ratio in light and dark mode and in all seven theme colors, and each page besides the tree loads only when it's first opened, so the first screen appears in under 2 seconds on a phone.
