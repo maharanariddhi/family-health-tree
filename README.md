@@ -39,6 +39,7 @@ Doctors ask "Does this run in your family?" and most people can't answer, becaus
 - **My health.** Your medications (dose and how often) and allergies (and the reaction). It stays private to you, even when the family tree is shared.
 - **Doctor visits.** Log each visit with the doctor, the reason, questions to ask (suggested from your family's risks), notes, and next steps.
 - **Reminders.** "Add to calendar" saves a visit to Apple, Google, or Outlook calendar, and a **Coming up** card lists visits in the next 60 days.
+- **Family packet.** One button prints the doctor summary plus the family tree, Patterns in your family, and the timeline, each on its own page, black on white even in dark mode.
 - **QR code for your doctor.** The doctor scans it and sees your family history on their own phone, read-only. The history is packed into the link itself, listing relatives by relationship rather than name, so nothing is uploaded.
 - **Doctor summary.** One printable page with risk levels, who to see, relatives with conditions, your medications and allergies, and **questions for your doctor** with space for the answers. It prints or saves as a PDF.
 
@@ -170,7 +171,7 @@ Family sharing needs a Firebase project. Put its web settings in a `.env.local` 
 npm test
 ```
 
-271 tests in 45 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its messages, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree picture's layout, the timeline, the About & privacy and Settings pages, pattern finding, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
+276 tests in 46 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its messages, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree picture's layout, the timeline, the About & privacy and Settings pages, pattern finding, the printed family packet, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
 
 ## Deploy
 
