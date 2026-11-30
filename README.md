@@ -19,6 +19,7 @@ Doctors ask "Does this run in your family?" and most people can't answer, becaus
 - **Photos and person icons.** Give anyone a photo (cropped and shrunk on your device) or an emoji person icon in one of five skin tones. It shows inside their shape in the chart, and a condition moves to a small badge in the corner.
 - **Family Interview, by voice too.** An Interview tab walks through Mom, Dad, and all four grandparents one question at a time (name, living, age, conditions), for filling in the tree while talking with a relative. Tap **Tap and say it** on any question to answer out loud: "She had diabetes when she was about sixty" ticks the condition and fills in the age, in English or Spanish.
 - **Ask a relative.** Send a question about someone ("How old was Grandpa when his heart disease started?") as a link. The relative answers on their phone with no account, sends a link back, and the answer drops into that person's notes. The question and answer travel inside the links; nothing is stored on a server.
+- **Family timeline.** A Timeline tab tells the family's story year by year: births, when each condition started, deaths, your doctor visits, and family moments you add ("1998: Mom moved to Chicago"). Years are worked out from ages (marked "about") or from an optional Year born.
 - **Notes** on each person and each condition, marked with a note icon in the chart.
 - **Any condition.** Pick from common conditions or type your own.
 
@@ -168,7 +169,7 @@ Family sharing needs a Firebase project. Put its web settings in a `.env.local` 
 npm test
 ```
 
-225 tests in 39 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its messages, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree picture's layout, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
+247 tests in 41 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its messages, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree picture's layout, the timeline, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
 
 ## Deploy
 
