@@ -54,8 +54,7 @@ Doctors ask "Does this run in your family?" and most people can't answer, becaus
 ### Coming back to it
 
 - **Grow your tree.** A family history score and a "Next:" suggestion for what to add, plus 12 achievements that pop up as you earn them.
-- **Backup and restore.** Download the whole family as a file and load it back on any device.
-- **Start over** erases the tree after asking.
+- **Settings.** A gear button opens one page for language, theme color, backup and restore (download the whole family as a file and load it back on any device), Family sharing, and Start over (erases the tree after asking).
 
 ### Made for everyone
 
@@ -170,7 +169,7 @@ Family sharing needs a Firebase project. Put its web settings in a `.env.local` 
 npm test
 ```
 
-252 tests in 42 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its messages, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree picture's layout, the timeline, the About & privacy page, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
+258 tests in 43 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its messages, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree picture's layout, the timeline, the About & privacy and Settings pages, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
 
 ## Deploy
 
