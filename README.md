@@ -25,6 +25,8 @@ Doctors ask "Does this run in your family?" and most people can't answer, becaus
 - **Conditions.** A menu page listing every condition in the family. Each opens its own Questions & answers page: what it is, with a three-step drawing of how it develops, the signs, who in the family has it and when it started, why family history matters (BRCA genes, Lynch syndrome, and more), what else raises the chance, how doctors check for it, who to see, and what to ask. Written from public CDC and NIH information, in English and Spanish.
 - **Relatives' medicines.** Record what a relative took for a condition, with a note like "helped a lot". It shows on the Doctor summary and on that condition's page, as a family record rather than a recommendation.
 - **Search and a "Still missing" checklist.** Search the tree by name, condition, or medicine; matches stay bright and everyone else fades. Each relative's editor lists the details still missing (age, year born, when each condition started, birthplace), and tapping one jumps to it.
+- **On this day.** Add a relative's birthday, and the tree page shows it on the day ("Kamala was born 85 years ago today") along with the week's upcoming birthdays.
+- **Light or dark pictures.** Save the tree or the timeline as a picture in light or dark colors, whatever mode the device is in.
 - **Notes** on each person and each condition, marked with a note icon in the chart.
 - **Any condition.** Pick from common conditions or type your own.
 
@@ -174,7 +176,7 @@ Family sharing needs a Firebase project. Put its web settings in a `.env.local` 
 npm test
 ```
 
-335 tests in 54 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its messages, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree and timeline pictures' layout, the timeline, the About & privacy and Settings pages, pattern finding, search, each relative's missing-details checklist, the printed family packet, condition pages and their explanations, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
+346 tests in 56 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its messages, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree and timeline pictures' layout and light or dark colors, the timeline, the About & privacy and Settings pages, pattern finding, search, each relative's missing-details checklist, birthdays, the printed family packet, condition pages and their explanations, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
 
 ## Speed and accessibility
 
