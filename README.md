@@ -33,7 +33,9 @@ Doctors ask "Does this run in your family?" and most people can't answer, becaus
 - **Share how it went.** Turn a visit into a short message (each question and the doctor's answer, plus next steps) to send to family by text or copy.
 - **Your doctors.** Save the doctors you see (with a tap-to-call number) and pick them when adding a visit; doctors from visits are added automatically.
 - **Visits per doctor, and saving from the search.** Tap a doctor to see every visit with them and what they said; save any doctor from Find nearby doctors to your list in one tap.
+- **Edit a doctor, or start a visit with them.** Change a saved doctor's name, specialty, phone, address, or add a note like "Mom's heart doctor" (renaming keeps their visits with them); "New visit" opens the visit form with that doctor filled in.
 - **Lifestyle and a score card.** Record whether relatives smoked, exercised, and ate well (Yes / No / Not sure), and print a one-page family health score card with a colored box per condition.
+- **QR code on paper.** The printed Doctor summary carries a QR code the doctor can scan for a read-only copy (no names, nothing uploaded).
 - **Notes** on each person and each condition, marked with a note icon in the chart.
 - **Any condition.** Pick from common conditions or type your own.
 
@@ -44,7 +46,7 @@ Doctors ask "Does this run in your family?" and most people can't answer, becaus
 - **How it's passed down.** Click a condition and colored lines trace each relative who has it down to you, with a note saying which side of the family it comes from.
 - **What each disease is,** with a link to the official CDC or NIH page.
 - **Who to see.** Each risk names the kind of specialist who treats it, such as a cardiologist for heart disease, and suggests a genetic counselor when a cancer runs strongly in the family.
-- **Find a doctor nearby.** Type a ZIP code to see up to five nearby specialists of that kind, with address, map link, and phone number, from the U.S. government's public directory of licensed clinicians. A short guide shows first-time users how, and a clear message explains a mistyped ZIP code or an area with no matches.
+- **Find a doctor nearby.** Type a ZIP code to see the five closest specialists of that kind, nearest first, with how far away each is, address, map link, and phone number, from the U.S. government's public directory of licensed clinicians. Search a relative's ZIP code too, like where your parents live; ZIP codes searched before stay one tap away. A short guide shows first-time users how, and a clear message explains a mistyped ZIP code or an area with no matches.
 
 ### Your own health
 
@@ -183,7 +185,7 @@ Family sharing needs a Firebase project. Put its web settings in a `.env.local` 
 npm test
 ```
 
-375 tests in 58 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its messages, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree and timeline pictures' layout and light or dark colors, the timeline, the About & privacy and Settings pages, pattern finding, search, each relative's missing-details checklist, birthdays, the printed family packet, condition pages and their explanations, glossary links, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
+384 tests in 59 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers), distances and nearest-first order, recent ZIP codes, and its messages, editing a saved doctor, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree and timeline pictures' layout and light or dark colors, the timeline, the About & privacy and Settings pages, pattern finding, search, each relative's missing-details checklist, birthdays, the printed family packet, condition pages and their explanations, glossary links, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
 
 ## Speed and accessibility
 
