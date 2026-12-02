@@ -48,6 +48,7 @@ Doctors ask "Does this run in your family?" and most people can't answer, becaus
 - **What each disease is,** with a link to the official CDC or NIH page.
 - **Who to see.** Each risk names the kind of specialist who treats it, such as a cardiologist for heart disease, and suggests a genetic counselor when a cancer runs strongly in the family.
 - **Find a doctor nearby.** Type a ZIP code to see the five closest specialists of that kind, nearest first, with how far away each is, address, map link, and phone number, from the U.S. government's public directory of licensed clinicians. Search a relative's ZIP code too, like where your parents live; ZIP codes searched before stay one tap away. A short guide shows first-time users how, and a clear message explains a mistyped ZIP code or an area with no matches.
+- **Female or male doctor.** An Any / Female / Male choice under the ZIP box shows only women or only men (from the directory's listed gender), remembered for next time; changing it redoes the search.
 
 ### Your own health
 
@@ -187,7 +188,7 @@ Family sharing needs a Firebase project. Put its web settings in a `.env.local` 
 npm test
 ```
 
-404 tests in 63 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers), distances and nearest-first order, recent ZIP codes, and its messages, editing a saved doctor, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree and timeline pictures' layout and light or dark colors, the timeline, the About & privacy and Settings pages, pattern finding, your children's risk levels, the family check-in reminder, search, each relative's missing-details checklist, birthdays, the printed family packet, condition pages and their explanations, glossary links, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
+408 tests in 63 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its Female / Male filter, distances and nearest-first order, recent ZIP codes, and its messages, editing a saved doctor, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree and timeline pictures' layout and light or dark colors, the timeline, the About & privacy and Settings pages, pattern finding, your children's risk levels, the family check-in reminder, search, each relative's missing-details checklist, birthdays, the printed family packet, condition pages and their explanations, glossary links, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
 
 ## Speed and accessibility
 
