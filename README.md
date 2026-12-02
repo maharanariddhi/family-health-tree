@@ -54,7 +54,7 @@ Doctors ask "Does this run in your family?" and most people can't answer, becaus
 
 ### Your own health
 
-- **My health.** Your medications (dose and how often), allergies (and the reaction), a symptom log, and vaccinations. It stays private to you, even when the family tree is shared.
+- **My health.** Your medications (dose and how often), allergies (and the reaction), blood pressure and weight readings, a symptom log, and vaccinations. It stays private to you, even when the family tree is shared.
 - **Your doctors.** Save the doctors you see (with a tap-to-call number) and pick them when adding a visit; doctors from visits are added automatically.
 - **Edit a doctor, or start a visit with them.** Change a saved doctor's name, specialty, phone, address, or add a note like "Mom's heart doctor" (renaming keeps their visits with them); "New visit" opens the visit form with that doctor filled in.
 - **Visits per doctor, and saving from the search.** Tap a doctor to see every visit with them and what they said; save any doctor from Find nearby doctors to your list in one tap.
@@ -63,6 +63,7 @@ Doctors ask "Does this run in your family?" and most people can't answer, becaus
 - **Share how it went.** Turn a visit into a short message (each question and the doctor's answer, plus next steps) to send to family by text or copy.
 - **Reminders.** "Add to calendar" saves a visit to Apple, Google, or Outlook calendar, and a **Coming up** card lists visits in the next 60 days.
 - **Medicine reminders.** Give a medicine a daily time and "Add to calendar" saves a reminder that repeats every day at that time, with an alert, in Apple, Google, or Outlook calendar.
+- **Blood pressure & weight.** Log readings (either or both) and see a small chart of each over time: two separate charts, never one with two scales, with the latest value at the end of each line and a readout on hover or with the arrow keys. The newest three appear on the Doctor summary. The app records the numbers; it doesn't judge them.
 - **Symptom log.** Jot down what you notice ("Headache, lasted 2 days") with a date; the newest five appear under "Recent symptoms" on the Doctor summary.
 - **Vaccinations.** Record your shots and the year of the latest one. Tetanus (every 10 years), flu, and COVID-19 (every season) show when one may be due, and the Doctor summary asks: "Tetanus (Td/Tdap): last one 2016, usually every 10 years. Am I due for one?"
 
@@ -82,6 +83,7 @@ Doctors ask "Does this run in your family?" and most people can't answer, becaus
 
 - **Family check-in.** After six months with no changes, the tree page asks "Last updated 6 months ago. Anything new in the family?" and walks through each relative one at a time: "Still the same?" or "Something's new", which opens their editor and moves on when you save. "Check in on everyone" starts it any time.
 - **Grow your tree.** A family history score and a "Next:" suggestion for what to add, plus 12 achievements that pop up as you earn them.
+- **Your family in numbers.** A link under the score opens a recap card (people, generations, countries, conditions tracked, the most common condition, the oldest relative, the earliest birth year, and where everyone was born) to save as a picture, or share straight to a text on phones.
 - **Settings.** A gear button opens one page for language, theme color, backup and restore (download the whole family as a file and load it back on any device), Family sharing, and Start over (erases the tree after asking).
 - **Quick tour.** The first time someone taps Start, a small card walks through four stops (the tree, Risk overview, the Doctor summary, then the language and Settings buttons), opening each page and pointing at it with a pulsing ring. Skip or finish it and it never comes back; Settings has "Show the tour again".
 
@@ -211,7 +213,7 @@ Family sharing needs a Firebase project. Put its web settings in a `.env.local` 
 npm test
 ```
 
-451 tests in 74 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its Female / Male filter, distances and nearest-first order, recent ZIP codes, and its messages, editing a saved doctor, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files (visits and daily medicine reminders), the symptom log and vaccine intervals, family sharing (invite links, what changed, the activity feed, who's online), the tree and timeline pictures' layout and light or dark colors, the timeline, the About & privacy and Settings pages, pattern finding, your children's risk levels, the screening timeline's ages, undo, comparing two relatives, questions to ask your family, the quick tour, the text size setting, the family check-in reminder, search, each relative's missing-details checklist, birthdays, the printed family packet, condition pages and their explanations, glossary links, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
+467 tests in 81 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its Female / Male filter, distances and nearest-first order, recent ZIP codes, and its messages, editing a saved doctor, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files (visits and daily medicine reminders), the symptom log and vaccine intervals, family sharing (invite links, what changed, the activity feed, who's online), the tree and timeline pictures' layout and light or dark colors, the timeline, the About & privacy and Settings pages, pattern finding, your children's risk levels, the screening timeline's ages, undo, comparing two relatives, questions to ask your family, the quick tour, the text size setting, the family-in-numbers card and its picture, blood pressure and weight readings, the family check-in reminder, search, each relative's missing-details checklist, birthdays, the printed family packet, condition pages and their explanations, glossary links, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
 
 ## Speed and accessibility
 
