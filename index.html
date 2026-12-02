@@ -13,8 +13,18 @@
     <link rel="icon" type="image/png" href="/family-health-tree/favicon.png" />
     <link rel="manifest" href="/family-health-tree/manifest.webmanifest" />
     <title>Family Health Tree</title>
-    <script type="module" crossorigin src="/family-health-tree/assets/index-BJUHaaAs.js"></script>
-    <link rel="stylesheet" crossorigin href="/family-health-tree/assets/index-Bf3g8wGd.css">
+    <!-- Light or dark before anything draws, so a dark page never flashes white (the same rule as src/theme.ts). -->
+    <script>
+      try {
+        var choice = localStorage.getItem("family-health-tree:theme");
+        var dark = choice === "dark" || (choice !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      } catch (error) {
+        document.documentElement.dataset.theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+    </script>
+    <script type="module" crossorigin src="/family-health-tree/assets/index-BRawTDME.js"></script>
+    <link rel="stylesheet" crossorigin href="/family-health-tree/assets/index-De8Gf2g0.css">
   </head>
   <body>
     <div id="root"></div>
