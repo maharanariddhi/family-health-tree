@@ -54,7 +54,7 @@ Doctors ask "Does this run in your family?" and most people can't answer, becaus
 
 ### Your own health
 
-- **My health.** Your medications (dose and how often) and allergies (and the reaction). It stays private to you, even when the family tree is shared.
+- **My health.** Your medications (dose and how often), allergies (and the reaction), a symptom log, and vaccinations. It stays private to you, even when the family tree is shared.
 - **Your doctors.** Save the doctors you see (with a tap-to-call number) and pick them when adding a visit; doctors from visits are added automatically.
 - **Edit a doctor, or start a visit with them.** Change a saved doctor's name, specialty, phone, address, or add a note like "Mom's heart doctor" (renaming keeps their visits with them); "New visit" opens the visit form with that doctor filled in.
 - **Visits per doctor, and saving from the search.** Tap a doctor to see every visit with them and what they said; save any doctor from Find nearby doctors to your list in one tap.
@@ -62,6 +62,9 @@ Doctors ask "Does this run in your family?" and most people can't answer, becaus
 - **Before and after a visit.** A "Before you go" checklist for upcoming doctor visits, and afterwards a place to tick which questions the doctor answered and note what they said.
 - **Share how it went.** Turn a visit into a short message (each question and the doctor's answer, plus next steps) to send to family by text or copy.
 - **Reminders.** "Add to calendar" saves a visit to Apple, Google, or Outlook calendar, and a **Coming up** card lists visits in the next 60 days.
+- **Medicine reminders.** Give a medicine a daily time and "Add to calendar" saves a reminder that repeats every day at that time, with an alert, in Apple, Google, or Outlook calendar.
+- **Symptom log.** Jot down what you notice ("Headache, lasted 2 days") with a date; the newest five appear under "Recent symptoms" on the Doctor summary.
+- **Vaccinations.** Record your shots and the year of the latest one. Tetanus (every 10 years), flu, and COVID-19 (every season) show when one may be due, and the Doctor summary asks: "Tetanus (Td/Tdap): last one 2016, usually every 10 years. Am I due for one?"
 
 ### Your family's story
 
@@ -85,6 +88,7 @@ Doctors ask "Does this run in your family?" and most people can't answer, becaus
 ### Made for everyone
 
 - **English and Spanish.** Switch anywhere; the doctor summary can be printed in English for the doctor.
+- **Large text.** A Normal / Large switch in Settings makes every word and button about 20% bigger, for grandparents filling in the tree with you; it's remembered, and every page still fits a phone without scrolling sideways.
 - **About & privacy.** A plain-language page, linked from every screen, listing each kind of information the app keeps, where it's kept, who can see it, and how to erase it.
 - **Clean, app-like design** in light and dark mode, with the Plus Jakarta Sans font and seven theme colors to choose from.
 - **Works on phones,** with a tab bar along the bottom. On an iPhone, open the link in Safari and choose Share → Add to Home Screen to install it like an app.
@@ -207,7 +211,7 @@ Family sharing needs a Firebase project. Put its web settings in a `.env.local` 
 npm test
 ```
 
-439 tests in 72 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its Female / Male filter, distances and nearest-first order, recent ZIP codes, and its messages, editing a saved doctor, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree and timeline pictures' layout and light or dark colors, the timeline, the About & privacy and Settings pages, pattern finding, your children's risk levels, the screening timeline's ages, undo, comparing two relatives, questions to ask your family, the quick tour, the family check-in reminder, search, each relative's missing-details checklist, birthdays, the printed family packet, condition pages and their explanations, glossary links, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
+451 tests in 74 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its Female / Male filter, distances and nearest-first order, recent ZIP codes, and its messages, editing a saved doctor, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files (visits and daily medicine reminders), the symptom log and vaccine intervals, family sharing (invite links, what changed, the activity feed, who's online), the tree and timeline pictures' layout and light or dark colors, the timeline, the About & privacy and Settings pages, pattern finding, your children's risk levels, the screening timeline's ages, undo, comparing two relatives, questions to ask your family, the quick tour, the text size setting, the family check-in reminder, search, each relative's missing-details checklist, birthdays, the printed family packet, condition pages and their explanations, glossary links, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
 
 ## Speed and accessibility
 
