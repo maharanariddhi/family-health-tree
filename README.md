@@ -6,64 +6,69 @@
 
 **Source code:** kept in a private CS 124 course repository; the public `family-health-tree` repository holds the built site.
 
-Doctors ask "Does this run in your family?" and most people can't answer, because the facts are scattered across relatives' memories. Family Health Tree lets you build your family tree as a medical pedigree chart, record the conditions your relatives have had and when they started, and see a family-history risk level for each condition, based on criteria published by the CDC. Then it helps you act on it: which kind of specialist to see, real doctors near you, your own health record and doctor visits, and a printable summary with questions to bring to your appointment. You can build the tree together with relatives, and keep their stories, birthplaces, and photos alongside their health. It records and explains; it does not diagnose or give medical advice.
+Doctors ask "Does this run in your family?" and most people can't answer, because the facts are scattered across relatives' memories. Family Health Tree lets you build your family tree as a medical pedigree chart, record the conditions your relatives have had and when they started, and see a family-history risk level for each condition, based on criteria published by the CDC. Then it helps you act on it: which check-ups to ask about and at what age, which kind of specialist to see, real doctors near you, your own health record and doctor visits, and a printable summary with questions to bring to your appointment. You can build the tree together with relatives, and keep their stories, birthplaces, and photos alongside their health. It records and explains; it does not diagnose or give medical advice.
 
 ![Welcome page with three steps: build your family tree, add health conditions, see your risk levels](docs/welcome.jpg)
 
 ## Features
 
-### Your family's health
+### Building the tree
 
 - **Pedigree chart.** The family is drawn the way genetic counselors draw it: squares for males, circles for females, a solid center for anyone with a condition, a slash for a relative who has died, and an arrow for you. Dad's side is on the left, mom's on the right, with great-grandparents above and cousins below their parents. Zoom in, zoom out, fit the whole family to the screen, or **find a person** by name.
-- **Save the tree as a picture.** One button downloads the chart as a sharp PNG with a title, the date, and the legend, always on a white background so it prints and texts well, even in dark mode.
 - **Photos and person icons.** Give anyone a photo (cropped and shrunk on your device) or an emoji person icon in one of five skin tones. It shows inside their shape in the chart, and a condition moves to a small badge in the corner.
 - **Family Interview, by voice too.** An Interview tab walks through Mom, Dad, and all four grandparents one question at a time (name, living, age, conditions), for filling in the tree while talking with a relative. Tap **Tap and say it** on any question to answer out loud: "She had diabetes when she was about sixty" ticks the condition and fills in the age, in English or Spanish.
 - **Ask a relative.** Send a question about someone ("How old was Grandpa when his heart disease started?") as a link. The relative answers on their phone with no account, sends a link back, and the answer drops into that person's notes. The question and answer travel inside the links; nothing is stored on a server.
-- **Family timeline.** A Timeline tab tells the family's story year by year: births, when each condition started, deaths, your doctor visits, and family moments you add ("1998: Mom moved to Chicago"). Years are worked out from ages (marked "about") or from an optional Year born. Save it as a picture to share.
-- **About & privacy.** A plain-language page, linked from every screen, listing each kind of information the app keeps, where it's kept, who can see it, and how to erase it.
-- **Patterns in your family.** For any condition two or more people share, the tree page points out what stands out ("2 on Mom's side", "In 3 generations", "Started younger in each generation: 55 → 45 → 30") and can light those people up in the chart. Observations only, never a diagnosis.
-- **Conditions.** A menu page listing every condition in the family. Each opens its own Questions & answers page: what it is, with a three-step drawing of how it develops, the signs, who in the family has it and when it started, why family history matters (BRCA genes, Lynch syndrome, and more), what else raises the chance, how doctors check for it, who to see, and what to ask. Written from public CDC and NIH information, in English and Spanish.
-- **Relatives' medicines.** Record what a relative took for a condition, with a note like "helped a lot". It shows on the Doctor summary and on that condition's page, as a family record rather than a recommendation.
+- **Questions to ask your family.** Under the Interview, everything still missing turns into a question ("How old was Asha when their diabetes (type 2) started?", "Where was Daniel born?"), grouped by person, closest relatives first. Tick one off once asked (remembered on the device), copy the rest into a message, or tap Fill in to open that person; a question goes away once its answer is in the tree.
 - **Search and a "Still missing" checklist.** Search the tree by name, condition, or medicine; matches stay bright and everyone else fades. Each relative's editor lists the details still missing (age, year born, when each condition started, birthplace), and tapping one jumps to it.
-- **On this day.** Add a relative's birthday, and the tree page shows it on the day ("Kamala was born 85 years ago today") along with the week's upcoming birthdays.
-- **Light or dark pictures.** Save the tree or the timeline as a picture in light or dark colors, whatever mode the device is in.
-- **Health terms.** A glossary of 20 health words in plain language. On condition pages, tap a dotted-underlined word like "insulin" or "screening" to see what it means.
-- **Why it's High.** Pick a condition and the box under the tree explains the level: which relatives set it, and what that means for your own chance, in plain words.
-- **Before and after a visit.** A "Before you go" checklist for upcoming doctor visits, and afterwards a place to tick which questions the doctor answered and note what they said.
-- **Share how it went.** Turn a visit into a short message (each question and the doctor's answer, plus next steps) to send to family by text or copy.
-- **Your doctors.** Save the doctors you see (with a tap-to-call number) and pick them when adding a visit; doctors from visits are added automatically.
-- **Visits per doctor, and saving from the search.** Tap a doctor to see every visit with them and what they said; save any doctor from Find nearby doctors to your list in one tap.
-- **Your children's view.** A Me / My children switch on Risk overview runs the same CDC rules one generation down (you're their parent, your parents their grandparents), shows each condition's level for your children next to yours, why it's lower or higher, and who it comes through. It counts your side only and says their other parent's family matters just as much.
-- **Screening timeline.** A third tab on Risk overview lists the check-ups worth asking a doctor about because of what runs in your family, each worded as a question with its usual starting age (from USPSTF, American Cancer Society, ADA, and AHA guidelines) and moved earlier when a close relative was diagnosed young. Split into "Now" and "Coming up" by your age.
-- **Edit a doctor, or start a visit with them.** Change a saved doctor's name, specialty, phone, address, or add a note like "Mom's heart doctor" (renaming keeps their visits with them); "New visit" opens the visit form with that doctor filled in.
-- **Lifestyle and a score card.** Record whether relatives smoked, exercised, and ate well (Yes / No / Not sure), and print a one-page family health score card with a colored box per condition.
-- **QR code on paper.** The printed Doctor summary carries a QR code the doctor can scan for a read-only copy (no names, nothing uploaded).
 - **Notes** on each person and each condition, marked with a note icon in the chart.
 - **Any condition.** Pick from common conditions or type your own.
+- **Undo.** Removing a relative, or a condition in their editor, shows "Removed Leo. Undo" for 8 seconds; Undo puts them back in the same place with everything they had.
+- **Save the tree as a picture.** One button downloads the chart as a sharp PNG with a title, the date, and the legend, always on a white background so it prints and texts well, even in dark mode.
+- **Light or dark pictures.** Save the tree or the timeline as a picture in light or dark colors, whatever mode the device is in.
 
 ### Understanding the risk
 
-- **When it started.** A chart of the age each relative's condition began, one row per condition, colored by side of the family, with your own age marked, so a pattern like "heart disease in the early 50s" stands out.
 - **Family-history risk levels.** Each condition gets a **High**, **Moderate**, or **Average** level, in red, yellow, and green, with a plain-language reason ("Grandpa S. had it at 52, which counts as early"). Clicking a condition highlights the relatives who have it.
+- **Why it's High.** Pick a condition and the box under the tree explains the level: which relatives set it, and what that means for your own chance, in plain words.
 - **How it's passed down.** Click a condition and colored lines trace each relative who has it down to you, with a note saying which side of the family it comes from.
+- **Patterns in your family.** For any condition two or more people share, the tree page points out what stands out ("2 on Mom's side", "In 3 generations", "Started younger in each generation: 55 → 45 → 30") and can light those people up in the chart. Observations only, never a diagnosis.
+- **Compare two relatives.** On the Conditions page, pick any two people to see their conditions side by side with the age each started; the ones they share come first, highlighted and marked "Both" ("They share 2 conditions: Diabetes (type 2), High blood pressure.").
+- **When it started.** A chart of the age each relative's condition began, one row per condition, colored by side of the family, with your own age marked, so a pattern like "heart disease in the early 50s" stands out.
+- **Your children's view.** A Me / My children switch on Risk overview runs the same CDC rules one generation down (you're their parent, your parents their grandparents), shows each condition's level for your children next to yours, why it's lower or higher, and who it comes through. It counts your side only and says their other parent's family matters just as much.
+- **Screening timeline.** A third tab on Risk overview lists the check-ups worth asking a doctor about because of what runs in your family, each worded as a question with its usual starting age (from USPSTF, American Cancer Society, ADA, and AHA guidelines) and moved earlier when a close relative was diagnosed young. Split into "Now" and "Coming up" by your age.
+- **Conditions.** A menu page listing every condition in the family. Each opens its own Questions & answers page: what it is, with a three-step drawing of how it develops, the signs, who in the family has it and when it started, why family history matters (BRCA genes, Lynch syndrome, and more), what else raises the chance, how doctors check for it, who to see, and what to ask. Written from public CDC and NIH information, in English and Spanish.
 - **What each disease is,** with a link to the official CDC or NIH page.
+- **Health terms.** A glossary of 20 health words in plain language. On condition pages, tap a dotted-underlined word like "insulin" or "screening" to see what it means.
+- **Relatives' medicines.** Record what a relative took for a condition, with a note like "helped a lot". It shows on the Doctor summary and on that condition's page, as a family record rather than a recommendation.
+
+### Taking it to a doctor
+
 - **Who to see.** Each risk names the kind of specialist who treats it, such as a cardiologist for heart disease, and suggests a genetic counselor when a cancer runs strongly in the family.
 - **Find a doctor nearby.** Type a ZIP code to see the five closest specialists of that kind, nearest first, with how far away each is, address, map link, and phone number, from the U.S. government's public directory of licensed clinicians. Search a relative's ZIP code too, like where your parents live; ZIP codes searched before stay one tap away. A short guide shows first-time users how, and a clear message explains a mistyped ZIP code or an area with no matches.
 - **Female or male doctor.** An Any / Female / Male choice under the ZIP box shows only women or only men (from the directory's listed gender), remembered for next time; changing it redoes the search.
+- **Doctor summary.** One printable page with risk levels, who to see, relatives with conditions, your medications and allergies, and **questions for your doctor** with space for the answers. It prints or saves as a PDF.
+- **QR code for your doctor.** The doctor scans it and sees your family history on their own phone, read-only. The history is packed into the link itself, listing relatives by relationship rather than name, so nothing is uploaded.
+- **QR code on paper.** The printed Doctor summary carries a QR code the doctor can scan for a read-only copy (no names, nothing uploaded).
+- **Family packet.** One button prints the doctor summary plus the family tree, Patterns in your family, and the timeline, each on its own page, black on white even in dark mode.
+- **Lifestyle and a score card.** Record whether relatives smoked, exercised, and ate well (Yes / No / Not sure), and print a one-page family health score card with a colored box per condition.
 
 ### Your own health
 
 - **My health.** Your medications (dose and how often) and allergies (and the reaction). It stays private to you, even when the family tree is shared.
+- **Your doctors.** Save the doctors you see (with a tap-to-call number) and pick them when adding a visit; doctors from visits are added automatically.
+- **Edit a doctor, or start a visit with them.** Change a saved doctor's name, specialty, phone, address, or add a note like "Mom's heart doctor" (renaming keeps their visits with them); "New visit" opens the visit form with that doctor filled in.
+- **Visits per doctor, and saving from the search.** Tap a doctor to see every visit with them and what they said; save any doctor from Find nearby doctors to your list in one tap.
 - **Doctor visits.** Log each visit with the doctor, the reason, questions to ask (suggested from your family's risks), notes, and next steps.
+- **Before and after a visit.** A "Before you go" checklist for upcoming doctor visits, and afterwards a place to tick which questions the doctor answered and note what they said.
+- **Share how it went.** Turn a visit into a short message (each question and the doctor's answer, plus next steps) to send to family by text or copy.
 - **Reminders.** "Add to calendar" saves a visit to Apple, Google, or Outlook calendar, and a **Coming up** card lists visits in the next 60 days.
-- **Family packet.** One button prints the doctor summary plus the family tree, Patterns in your family, and the timeline, each on its own page, black on white even in dark mode.
-- **QR code for your doctor.** The doctor scans it and sees your family history on their own phone, read-only. The history is packed into the link itself, listing relatives by relationship rather than name, so nothing is uploaded.
-- **Doctor summary.** One printable page with risk levels, who to see, relatives with conditions, your medications and allergies, and **questions for your doctor** with space for the answers. It prints or saves as a PDF.
 
 ### Your family's story
 
 - **Heritage map.** Record where each relative was born and a few lines of their story; a world map pins every birthplace.
+- **Family timeline.** A Timeline tab tells the family's story year by year: births, when each condition started, deaths, your doctor visits, and family moments you add ("1998: Mom moved to Chicago"). Years are worked out from ages (marked "about") or from an optional Year born. Save it as a picture to share.
 - **Family story slideshow.** "Play family story" on the home screen presents each generation, with photos, birthplaces, and stories.
+- **On this day.** Add a relative's birthday, and the tree page shows it on the day ("Kamala was born 85 years ago today") along with the week's upcoming birthdays.
 
 ### Building it together
 
@@ -79,16 +84,27 @@ Doctors ask "Does this run in your family?" and most people can't answer, becaus
 ### Made for everyone
 
 - **English and Spanish.** Switch anywhere; the doctor summary can be printed in English for the doctor.
+- **About & privacy.** A plain-language page, linked from every screen, listing each kind of information the app keeps, where it's kept, who can see it, and how to erase it.
 - **Clean, app-like design** in light and dark mode, with the Plus Jakarta Sans font and seven theme colors to choose from.
 - **Works on phones,** with a tab bar along the bottom. On an iPhone, open the link in Safari and choose Share → Add to Home Screen to install it like an app.
 
-| The tree page | Who to see and nearby doctors | Doctor summary |
-|---|---|---|
-| ![Tree page with emoji person icons in a pedigree chart, a family history score, a Coming up card, and risk levels](docs/pedigree-chart.jpg) | ![Risk overview cards with disease descriptions, who to see, and five nearby endocrinologists for a ZIP code](docs/risk-cards.jpg) | ![Doctor summary with medications, allergies, and risk levels with reasons and who to see](docs/doctor-summary.jpg) |
+## Screenshots
+
+| The tree page | Screening timeline |
+|---|---|
+| ![Family tree page with a pedigree chart of three generations using emoji person icons, a family history score, a Coming up visit, and Patterns in your family](docs/pedigree-chart.jpg) | ![Screening timeline tab on Risk overview with questions for a doctor, split into Now and Coming up, such as colon cancer screening at 39 instead of the usual 45](docs/screening-timeline.jpg) |
+
+| Who to see and nearby doctors | Your children's view |
+|---|---|
+| ![Risk overview cards with what each disease is, who to see, and the closest endocrinologists for a ZIP code, with an Any / Female / Male choice](docs/risk-cards.jpg) | ![My children view comparing each condition's level for your children with yours, and who in their family has it](docs/children.jpg) |
+
+| A condition's Questions & answers | Doctor summary |
+|---|---|
+| ![Diabetes page with a three-step drawing of how insulin resistance develops, and sections for signs and who in the family has it](docs/condition-page.jpg) | ![Doctor summary with medications, allergies, and each risk level with the reason and who to see](docs/doctor-summary.jpg) |
 
 | Heritage map | My health |
 |---|---|
-| ![World map with pins for where relatives were born, and their stories](docs/heritage.jpg) | ![Medications, allergies, and an upcoming doctor visit with questions to ask and Add to calendar](docs/my-health.jpg) |
+| ![World map with numbered pins for where relatives were born, and the stories of those born in India](docs/heritage.jpg) | ![My health page with medications, allergies, and saved doctors with a tap-to-call number](docs/my-health.jpg) |
 
 *Screenshots use a made-up example family. The nearby doctors come from the public NPI Registry.*
 
@@ -109,8 +125,8 @@ The criteria name eight conditions: coronary heart disease, stroke, type 2 diabe
 ```mermaid
 flowchart LR
     subgraph Browser["Browser (GitHub Pages)"]
-        UI["React screens<br/>Tree · Interview · Heritage · Risks · My health · Summary · Sharing"]
-        Logic["Plain TypeScript<br/>pedigree layout · CDC risk rules · specialists · questions · score · calendar"]
+        UI["React screens<br/>Tree · Interview · Heritage · Timeline · Risks · Conditions · My health · Summary · Sharing"]
+        Logic["Plain TypeScript<br/>pedigree layout · CDC risk rules · screening ages · specialists · questions · score · calendar"]
         Text["i18n<br/>English · Spanish"]
         Store[("localStorage")]
         Sync["Family sharing<br/>loaded only when used"]
@@ -141,7 +157,8 @@ The app is a static single-page app that works entirely in the browser; without 
 | Relationships and form validation | `src/family.ts` |
 | Pedigree layout: places each generation, couple, and sibling group without overlaps | `src/pedigree.ts` |
 | Family-history risk levels | `src/risk.ts` |
-| Specialists for each condition, and questions for the doctor | `src/specialists.ts`, `src/doctorQuestions.ts` |
+| Specialists for each condition, questions for the doctor, and the screening timeline | `src/specialists.ts`, `src/doctorQuestions.ts`, `src/screening.ts` |
+| Patterns, your children's levels, and the family check-in | `src/patterns.ts`, `src/childrenRisk.ts`, `src/checkIn.ts` |
 | Disease descriptions and CDC/NIH links | `src/conditionInfo.ts` |
 | Nearby doctor search (server, and calling it from the app) | `server/doctors.ts` (deployed as `api/doctors.ts`), `src/doctorSearch.ts` |
 | My health, doctor visits, and calendar files | `src/healthRecord.ts`, `src/calendar.ts` |
@@ -156,7 +173,7 @@ The app is a static single-page app that works entirely in the browser; without 
 ## Key decisions
 
 - **Risk levels, not percentages.** A real percentage chance depends on age, lifestyle, genetics, and disease-specific models, so a number computed from a family tree alone would be misleading. The app uses published CDC criteria instead and says what each level means for a doctor's visit.
-- **Questions, never advice.** The doctor summary suggests questions to ask, not what to do; the doctor decides.
+- **Questions, never advice.** The doctor summary and the screening timeline suggest questions to ask, not what to do; the doctor decides. The screening timeline's ages come from published guidelines (USPSTF, American Cancer Society, American Diabetes Association, American Heart Association), and the page names them.
 - **A pedigree chart instead of a simple list.** It's the standard format in genetic counseling, so the chart is familiar to a doctor. That meant writing a custom layout algorithm rather than using a charting library.
 - **Accounts are optional.** Family health history is sensitive, so the app works fully without signing in, and then the family stays in the browser (only a specialist type and ZIP code leave the device, for the doctor search). Signing in is only for sharing with relatives, who join by an invite link that can't be guessed.
 - **My health is never shared.** In a shared family, everyone edits the same tree, but each person's medications, allergies, and visits stay in a private space only they can read.
@@ -189,7 +206,7 @@ Family sharing needs a Firebase project. Put its web settings in a `.env.local` 
 npm test
 ```
 
-419 tests in 65 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its Female / Male filter, distances and nearest-first order, recent ZIP codes, and its messages, editing a saved doctor, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree and timeline pictures' layout and light or dark colors, the timeline, the About & privacy and Settings pages, pattern finding, your children's risk levels, the screening timeline's ages, the family check-in reminder, search, each relative's missing-details checklist, birthdays, the printed family packet, condition pages and their explanations, glossary links, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
+433 tests in 70 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its Female / Male filter, distances and nearest-first order, recent ZIP codes, and its messages, editing a saved doctor, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files, family sharing (invite links, what changed, the activity feed, who's online), the tree and timeline pictures' layout and light or dark colors, the timeline, the About & privacy and Settings pages, pattern finding, your children's risk levels, the screening timeline's ages, undo, comparing two relatives, questions to ask your family, the family check-in reminder, search, each relative's missing-details checklist, birthdays, the printed family packet, condition pages and their explanations, glossary links, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
 
 ## Speed and accessibility
 
