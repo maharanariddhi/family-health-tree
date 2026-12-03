@@ -74,6 +74,7 @@ Doctors ask "Does this run in your family?" and most people can't answer, becaus
 
 - **Heritage map.** Record where each relative was born and a few lines of their story; a world map pins every birthplace.
 - **Family timeline.** A Timeline tab tells the family's story year by year: births, when each condition started, deaths, your doctor visits, and family moments you add ("1998: Mom moved to Chicago"). Years are worked out from ages (marked "about") or from an optional Year born. Save it as a picture to share.
+- **Family album.** An Album page shows everyone's photo in a grid by generation (great-grandparents down to children), with their icon or initials and an "Add a photo" link when there's no photo yet. Tap anyone for a large view with their relationship, birthplace, and story, then step through the family with the arrows, a swipe, or the arrow keys.
 - **Family story slideshow.** "Play family story" on the home screen presents each generation, with photos, birthplaces, and stories.
 - **On this day.** Add a relative's birthday, and the tree page shows it on the day ("Kamala was born 85 years ago today") along with the week's upcoming birthdays.
 
@@ -173,7 +174,7 @@ The app is a static single-page app that works entirely in the browser; without 
 | Disease descriptions and CDC/NIH links | `src/conditionInfo.ts` |
 | Nearby doctor search (server, and calling it from the app) | `server/doctors.ts` (deployed as `api/doctors.ts`), `src/doctorSearch.ts` |
 | My health, doctor visits, and calendar files | `src/healthRecord.ts`, `src/calendar.ts` |
-| Interview, heritage, slideshow, photos, and person icons | `src/interview.ts`, `src/heritage.ts`, `src/slideshow.ts`, `src/photo.ts`, `src/avatar.ts` |
+| Interview, heritage, slideshow, the family album, photos, and person icons | `src/interview.ts`, `src/heritage.ts`, `src/slideshow.ts`, `src/album.ts`, `src/photo.ts`, `src/avatar.ts` |
 | Family history score and achievements | `src/progress.ts` |
 | Family sharing: invite links and change tracking, Firebase, and the sync hook | `src/sharing.ts`, `src/cloud/`, `firestore.rules` |
 | English and Spanish text | `src/i18n/` |
@@ -217,7 +218,7 @@ Family sharing needs a Firebase project. Put its web settings in a `.env.local` 
 npm test
 ```
 
-489 tests in 88 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its Female / Male filter, distances and nearest-first order, recent ZIP codes, and its messages, editing a saved doctor, form validation, the interview, heritage, slideshow, photos and person icons, the score and achievements, calendar files (visits and daily medicine reminders), the symptom log and vaccine intervals, family sharing (invite links, what changed, the activity feed, who's online), the tree and timeline pictures' layout and light or dark colors, the timeline, the About & privacy and Settings pages, pattern finding, your children's risk levels, the screening timeline's ages, undo, comparing two relatives, questions to ask your family and texting them, the quick tour, the text size and light or dark settings, the family-in-numbers card and its picture, blood pressure and weight readings, the family check-in reminder, search, each relative's missing-details checklist, birthdays, the printed family packet, condition pages and their explanations, glossary links, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
+494 tests in 90 files cover the chart layout (placement and no overlaps), each CDC risk rule, specialists and doctor questions in both languages, the doctor search (with fake directory answers) and its Female / Male filter, distances and nearest-first order, recent ZIP codes, and its messages, editing a saved doctor, form validation, the interview, heritage, slideshow, the family album, photos and person icons, the score and achievements, calendar files (visits and daily medicine reminders), the symptom log and vaccine intervals, family sharing (invite links, what changed, the activity feed, who's online), the tree and timeline pictures' layout and light or dark colors, the timeline, the About & privacy and Settings pages, pattern finding, your children's risk levels, the screening timeline's ages, undo, comparing two relatives, questions to ask your family and texting them, the quick tour, the text size and light or dark settings, the family-in-numbers card and its picture, blood pressure and weight readings, the family check-in reminder, search, each relative's missing-details checklist, birthdays, the printed family packet, condition pages and their explanations, glossary links, the main screens, and saving, loading, backups, and erasing, including recovering from corrupted saved data.
 
 ## Speed and accessibility
 
